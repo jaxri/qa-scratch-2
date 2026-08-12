@@ -1,0 +1,29 @@
+{
+  "_note": "qa-scratch-2 — instance brand pack (overrides over config/branding.neutral.json). Authored by `bongos init`. Fill the LOOK (palette/fonts/wordmark) with your own LLM via docs/branding-fill-prompt.md.",
+  "identity": {
+    "productName": "qa-scratch-2",
+    "worldName": "qa-scratch-2",
+    "company": {
+      "name": "",
+      "site": ""
+    }
+  },
+  "llmProjectName": "qa-scratch-2",
+  "domains": {
+    "publicOrigin": "https://qa-scratch-2.qa.test",
+    "buildersOrigin": "https://qa-scratch-2.qa.test",
+    "statusOrigin": "https://qa-scratch-2.qa.test",
+    "oauthOrigin": "https://qa-scratch-2.qa.test"
+  },
+  "repo": {
+    "owner": "jaxri",
+    "name": "qa-scratch-2"
+  },
+  "firstAdmin": "jaxri",
+  "currency": {
+    "label": "credits",
+    "symbol": ""
+  },
+  "envPrefix": "CLOUDBONGOS",
+  "configDir": "qa-scratch-2"
+}
